@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taqwa High School · PTA Exco Report · 2025/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:    #152742;
+    --navy2:   #1e3a5f;
+    --gold:    #C6973F;
+    --gold2:   #e0b96a;
+    --cream:   #FAF7F2;
+    --ink:     #1a1a1a;
+    --muted:   #5a5a5a;
+    --rule:    #d6c9b5;
+    --green:   #1e5c38;
+    --green-l: #e4f4ec;
+    --amber:   #7a4e00;
+    --amber-l: #fef3df;
+    --orange:  #c05a1a;
+    --orange-l:#fef0e0;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; }
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--cream);
+    color: var(--ink);
+  }
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background:
+      radial-gradient(ellipse 55% 35% at 5% 15%, rgba(21,39,66,.05) 0%, transparent 65%),
+      radial-gradient(ellipse 45% 45% at 95% 85%, rgba(198,151,63,.06) 0%, transparent 55%);
+    pointer-events: none; z-index: 0;
+  }
+
+  .page { position: relative; z-index: 1; max-width: 100%; margin: 0; padding-bottom: 80px; }
+
+  /* ═══ COVER ═══ */
+  .cover {
+    background: var(--navy);
+    padding: 60px 80px 52px;
+    position: relative; overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute; top: -80px; right: -80px;
+    width: 380px; height: 380px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(198,151,63,.16) 0%, transparent 68%);
+  }
+  .cover::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold2), var(--gold));
+  }
+  .cover-eyebrow {
+    font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold2); margin-bottom: 18px;
+  }
+  .cover-school {
+    font-family: 'Playfair Display', serif; font-size: 44px; font-weight: 700;
+    color: #fff; line-height: 1.08; margin-bottom: 8px;
+  }
+  .cover-subtitle {
+    font-family: 'Playfair Display', serif; font-size: 20px; font-style: italic;
+    font-weight: 500; color: var(--gold2); margin-bottom: 40px;
+  }
+  .cover-meta {
+    max-width: 580px; border: 1px solid rgba(198,151,63,.28); border-radius: 3px; overflow: hidden;
+  }
+  .cover-meta-row { display: grid; grid-template-columns: 150px 1fr; }
+  .cover-meta-row + .cover-meta-row { border-top: 1px solid rgba(198,151,63,.15); }
+  .cm-label {
+    font-family: 'DM Sans', sans-serif; font-size: 11px; letter-spacing: 0.12em;
+    text-transform: uppercase; color: rgba(255,255,255,.45); padding: 10px 14px;
+    background: rgba(255,255,255,.04);
+  }
+  .cm-val {
+    font-family: 'DM Sans', sans-serif; font-size: 13px; color: rgba(255,255,255,.88);
+    padding: 10px 16px; background: rgba(255,255,255,.02);
+  }
+
+  /* ═══ BODY ═══ */
+  .body-wrap {
+    background: #fff; padding: 0 80px;
+    border-left: 1px solid #e8e2d8; border-right: 1px solid #e8e2d8; border-bottom: 1px solid #e8e2d8;
+  }
+
+  .section { padding: 48px 0 40px; border-bottom: 1px solid var(--rule); }
+  .section:last-child { border-bottom: none; }
+
+  .sec-hd { display: flex; align-items: baseline; gap: 16px; margin-bottom: 28px; }
+  .sec-num {
+    font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.16em; color: var(--gold); text-transform: uppercase;
+    flex-shrink: 0; padding-top: 5px;
+  }
+  .sec-title {
+    font-family: 'Playfair Display', serif; font-size: 25px; font-weight: 700;
+    color: var(--navy); padding-bottom: 10px;
+    border-bottom: 2.5px solid var(--navy); flex: 1; line-height: 1.2;
+  }
+
+  .sub-hd {
+    font-family: 'DM Sans', sans-serif; font-size: 11.5px; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold);
+    margin: 30px 0 12px;
+  }
+
+  p.bt {
+    font-family: 'Source Serif 4', serif; font-size: 15.5px; font-weight: 300;
+    line-height: 1.82; color: #2a2a2a; text-align: justify; margin-bottom: 14px;
+  }
+  p.bt strong { font-weight: 600; color: var(--navy); }
+
+  /* ═══ TABLES ═══ */
+  table.rt {
+    width: 100%; border-collapse: collapse;
+    font-family: 'DM Sans', sans-serif; font-size: 13.5px; margin: 16px 0 24px;
+  }
+  table.rt thead tr { background: var(--navy); }
+  table.rt thead th {
+    color: #fff; padding: 11px 14px; text-align: center;
+    font-weight: 500; font-size: 11.5px; letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  table.rt th.left { text-align: left; }
+  table.rt tbody tr:nth-child(odd)  { background: #fff; }
+  table.rt tbody tr:nth-child(even) { background: #f5f1ec; }
+  table.rt tbody tr.tot { background: var(--navy2) !important; }
+  table.rt tbody tr.tot td { color: #fff !important; font-weight: 600; }
+  table.rt td {
+    padding: 10px 14px; text-align: center; color: #1a1a1a;
+    border-bottom: 1px solid #e4ddd3;
+  }
+  table.rt td.left { text-align: left; }
+
+  /* ═══ STAT CARDS ═══ */
+  .stat-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin: 18px 0 24px; }
+  .stat-card {
+    background: var(--cream); border: 1px solid #ddd6c8;
+    border-top: 3px solid var(--navy); padding: 18px 14px; text-align: center;
+  }
+  .stat-card.gold { border-top-color: var(--gold); }
+  .stat-big { font-family: 'Playfair Display', serif; font-size: 38px; font-weight: 700; color: var(--navy); line-height: 1; margin-bottom: 4px; }
+  .stat-card.gold .stat-big { color: var(--gold); }
+  .stat-lbl { font-family: 'DM Sans', sans-serif; font-size: 11.5px; color: var(--muted); letter-spacing: 0.05em; }
+
+  /* ═══ CALLOUT BOXES ═══ */
+  .callout {
+    border-left: 5px solid; padding: 14px 18px 14px 18px;
+    margin: 16px 0; border-radius: 0 3px 3px 0;
+  }
+  .callout.green  { border-color: var(--green);  background: var(--green-l); }
+  .callout.amber  { border-color: var(--amber);  background: var(--amber-l); }
+  .callout.orange { border-color: var(--orange); background: var(--orange-l); }
+  .callout.navy   { border-color: var(--navy);   background: #eef2f7; }
+  .callout-tag {
+    font-family: 'DM Sans', sans-serif; font-size: 10.5px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-bottom: 6px;
+  }
+  .callout p {
+    font-family: 'Source Serif 4', serif; font-size: 14.5px; font-weight: 300;
+    line-height: 1.75; color: #1e1e1e; margin: 0;
+  }
+  .callout p strong { font-weight: 600; }
+
+  /* ═══ TIMELINE ═══ */
+  .tl { margin: 18px 0; }
+  .tl-item { display: grid; grid-template-columns: 170px 1fr; margin-bottom: 2px; }
+  .tl-date {
+    background: var(--navy); color: var(--gold2);
+    font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 500;
+    padding: 12px 14px; display: flex; align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+  }
+  .tl-body { background: #f6f3ee; padding: 12px 16px; border-bottom: 1px solid #e4ddd3; }
+  .tl-class {
+    font-family: 'DM Sans', sans-serif; font-size: 10.5px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.1em; color: var(--navy); margin-bottom: 2px;
+  }
+  .tl-desc { font-family: 'Source Serif 4', serif; font-size: 14px; font-weight: 300; color: #2a2a2a; line-height: 1.5; }
+
+  /* ═══ PERFORMANCE BLOCK ═══ */
+  .perf-block {
+    display: grid; grid-template-columns: auto 1fr;
+    gap: 28px; align-items: center;
+    background: var(--navy); padding: 28px 32px; margin: 20px 0;
+  }
+  .perf-num { font-family: 'Playfair Display', serif; font-size: 58px; font-weight: 700; color: var(--gold2); line-height: 1; }
+  .perf-num span { font-size: 28px; }
+  .perf-lbl {
+    font-family: 'DM Sans', sans-serif; font-size: 11.5px; text-transform: uppercase;
+    letter-spacing: 0.14em; color: rgba(255,255,255,.55); margin-bottom: 7px;
+  }
+  .perf-desc {
+    font-family: 'Source Serif 4', serif; font-size: 15px; font-weight: 300;
+    font-style: italic; color: rgba(255,255,255,.85); line-height: 1.55;
+  }
+
+  /* ═══ BULLET LIST ═══ */
+  .report-ul { list-style: none; margin: 10px 0 20px; }
+  .report-ul li {
+    font-family: 'Source Serif 4', serif; font-size: 15px; font-weight: 300;
+    line-height: 1.75; color: #2a2a2a; padding: 7px 0 7px 28px; position: relative;
+    border-bottom: 1px solid #f0ebe3;
+  }
+  .report-ul li:last-child { border-bottom: none; }
+  .report-ul li::before {
+    content: ''; position: absolute; left: 0; top: 15px;
+    width: 8px; height: 8px; border-radius: 50%; background: var(--gold);
+  }
+
+  /* ═══ PRAYER BLOCK ═══ */
+  .prayer {
+    text-align: center; padding: 22px 32px;
+    background: linear-gradient(135deg, var(--cream), #f0ead8);
+    border: 1px solid var(--rule); margin: 22px 0; position: relative;
+  }
+  .prayer::before, .prayer::after { content: '✦'; position: absolute; top: 10px; color: var(--gold); font-size: 10px; }
+  .prayer::before { left: 16px; } .prayer::after { right: 16px; }
+  .prayer p { font-family: 'Playfair Display', serif; font-size: 15.5px; font-style: italic; color: var(--navy); line-height: 1.75; }
+
+  /* ═══ SIGN-OFF ═══ */
+  .signoff { padding-top: 36px; border-top: 2px solid var(--navy); margin-top: 10px; }
+  .signoff-intro {
+    font-family: 'Source Serif 4', serif; font-size: 15.5px; font-weight: 300;
+    font-style: italic; color: var(--muted); margin-bottom: 28px; line-height: 1.75;
+  }
+  .signoff-name { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 600; color: var(--navy); }
+  .signoff-role { font-family: 'DM Sans', sans-serif; font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+  .signoff-date { font-family: 'DM Sans', sans-serif; font-size: 12px; color: #c8bfb0; margin-top: 18px; letter-spacing: 0.08em; }
+
+  @media print {
+    .cover, table.rt thead tr, table.rt tbody tr.tot, .perf-block, .tl-date
+    { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ══ COVER ══ -->
+<div class="cover">
+  <div class="cover-eyebrow">Confidential · PTA Executive Committee</div>
+  <div class="cover-school">Taqwa High School</div>
+  <div class="cover-subtitle">Head of School's Report to the PTA Exco</div>
+  <div class="cover-meta">
+    <div class="cover-meta-row"><div class="cm-label">Submitted To</div><div class="cm-val">PTA Executive Committee</div></div>
+    <div class="cover-meta-row"><div class="cm-label">Prepared By</div><div class="cm-val">Head of School</div></div>
+    <div class="cover-meta-row"><div class="cm-label">Covering</div><div class="cm-val">Second Term Report &amp; Third Term Opening Update</div></div>
+    <div class="cover-meta-row"><div class="cm-label">Session</div><div class="cm-val">2025/2026 Academic Year</div></div>
+    <div class="cover-meta-row"><div class="cm-label">Date</div><div class="cm-val">May 2026</div></div>
+  </div>
+</div>
+
+<!-- ══ BODY ══ -->
+<div class="body-wrap">
+
+  <!-- 1. Overview -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">01</div><div class="sec-title">Overview</div></div>
+    <p class="bt">All praise is due to Almighty Allah, whose blessings continue to guide, protect, and elevate our school and every family within our community. We are grateful for His mercies and ask for His continued favour as we navigate this pivotal season in the academic year.</p>
+    <p class="bt">This report is presented to the PTA Executive Committee to provide a transparent account of school affairs — covering the conclusion of the second term, key developments as the third term commences, enrolment and boarding data, academic performance, staffing matters, and the critical examination season now underway for our terminal classes.</p>
+    <p class="bt">We thank the Exco for their time, their continued partnership, and their unwavering commitment to the welfare of our students and the progress of this institution.</p>
+  </div>
+
+  <!-- 2. School Population -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">02</div><div class="sec-title">School Population</div></div>
+
+    <div class="sub-hd">Enrolment by Class</div>
+    <table class="rt">
+      <thead><tr><th>Class</th><th>No. of Students</th><th>Remarks</th></tr></thead>
+      <tbody>
+        <tr><td>Year 7</td><td>26</td><td>—</td></tr>
+        <tr><td>Year 8</td><td>24</td><td>—</td></tr>
+        <tr><td>Year 9</td><td>22</td><td>BECE Preparation Ongoing</td></tr>
+        <tr><td>SS1</td><td>22</td><td>—</td></tr>
+        <tr><td>SS2</td><td>32</td><td>—</td></tr>
+        <tr><td>SS3</td><td>16</td><td>WASSCE Underway</td></tr>
+        <tr class="tot"><td>Total</td><td>142</td><td>All Classes</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sub-hd">Boarding Population</div>
+    <div class="stat-row">
+      <div class="stat-card"><div class="stat-big">35</div><div class="stat-lbl">Male Boarders</div></div>
+      <div class="stat-card"><div class="stat-big">27</div><div class="stat-lbl">Female Boarders</div></div>
+      <div class="stat-card gold"><div class="stat-big">62</div><div class="stat-lbl">Total Boarding Students</div></div>
+    </div>
+  </div>
+
+  <!-- 2b. Term 3 Population Update -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">02b</div><div class="sec-title">Third Term Enrolment Update</div></div>
+    <p class="bt">The figures below reflect enrolment as at the commencement of the Third Term. A detailed gender breakdown is provided alongside a comparison with second term figures to track population movement.</p>
+
+    <div class="sub-hd">Enrolment by Class — Term 3 (Current)</div>
+    <table class="rt">
+      <thead>
+        <tr><th>Class</th><th>Boys</th><th>Girls</th><th>Term 3 Total</th><th>Term 2 Total</th><th>Change</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Year 7</td><td>16</td><td>11</td><td>27</td><td>26</td><td style="color:#1e5c38;font-weight:600;">▲ +1</td></tr>
+        <tr><td>Year 8</td><td>12</td><td>13</td><td>25</td><td>24</td><td style="color:#1e5c38;font-weight:600;">▲ +1</td></tr>
+        <tr><td>Year 9</td><td>10</td><td>12 ✦</td><td>22</td><td>22</td><td style="color:#888;font-weight:500;">— 0</td></tr>
+        <tr><td>SS1</td><td>8</td><td>15</td><td>23</td><td>22</td><td style="color:#1e5c38;font-weight:600;">▲ +1</td></tr>
+        <tr><td>SS2</td><td>21</td><td>12</td><td>33</td><td>32</td><td style="color:#1e5c38;font-weight:600;">▲ +1</td></tr>
+        <tr><td>SS3</td><td>9</td><td>7</td><td>16</td><td>16</td><td style="color:#888;font-weight:500;">— 0</td></tr>
+        <tr class="tot"><td>Total</td><td>76</td><td>70</td><td>146</td><td>142</td><td style="color:#e0b96a;font-weight:600;">▲ +4</td></tr>
+      </tbody>
+    </table>
+    <p style="font-family:'DM Sans',sans-serif;font-size:11.5px;color:var(--muted);margin:-8px 0 20px;padding:8px 14px;background:#f9f6f1;border-left:3px solid var(--gold);border-radius:0 2px 2px 0;">✦ One Year 9 girl is currently attending Taqwa High School <strong>virtually from Saudi Arabia</strong>, fully engaged in the school curriculum remotely.</p>
+    <p class="bt">The chart below compares boys and girls per class across both terms, giving a clear view of how the gender balance has shifted at the start of the new term.</p>
+
+    <div style="background:#fff;border:1px solid #e8e2d8;border-radius:4px;padding:28px 24px 16px;margin:16px 0 8px;">
+      <canvas id="genderChart" height="280"></canvas>
+    </div>
+    <p style="font-family:'DM Sans',sans-serif;font-size:11px;color:#aaa;text-align:center;margin-bottom:20px;letter-spacing:0.05em;">FIGURE 1 — Boys vs Girls by Class: Term 2 and Term 3 Comparison</p>
+
+    <div class="sub-hd">Population Summary</div>
+    <div class="stat-row" style="grid-template-columns:repeat(4,1fr);">
+      <div class="stat-card"><div class="stat-big">76</div><div class="stat-lbl">Boys — Term 3</div></div>
+      <div class="stat-card"><div class="stat-big">70</div><div class="stat-lbl">Girls — Term 3</div></div>
+      <div class="stat-card gold"><div class="stat-big">146</div><div class="stat-lbl">Total — Term 3</div></div>
+      <div class="stat-card" style="border-top-color:#1e5c38;"><div class="stat-big" style="color:#1e5c38;font-size:30px;">+4</div><div class="stat-lbl">vs Term 2 (142)</div></div>
+    </div>
+    <p class="bt" style="margin-top:14px;">The net increase of four students from Term 2 is driven primarily by SS2, which saw the largest growth this term, and Year 9 holding steady at 22 students — matching the Term 2 figure. Notably, one Year 9 girl is currently attending school virtually from Saudi Arabia (marked ✦). All other classes maintained or showed modest growth. The overall gender balance remains near-equal, with boys (76) and girls (70) reflecting healthy co-educational balance across the school.</p>
+  </div>
+
+  <!-- 3. Third Term Update -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">03</div><div class="sec-title">Third Term Update</div></div>
+    <p class="bt">The school officially resumed for the <strong>Third Term on Monday, 4th May 2026</strong>. Resumption was orderly, and we are grateful for the cooperation of parents and guardians in ensuring timely returns across all classes.</p>
+
+    <div class="sub-hd">SS3 — WASSCE 2026</div>
+    <div class="callout green">
+      <div class="callout-tag">SS3 · WASSCE Commencement</div>
+      <p>Our SS3 students commenced the <strong>2026 West African Senior School Certificate Examination (WASSCE)</strong> on <strong>Tuesday, 12th May 2026</strong>, beginning most gloriously with the <strong>Yoruba Language paper</strong>. We congratulate them on reaching this milestone — may Allah Al-Fattāḥ open doors of excellence for them, and grant them clarity of mind, strength of heart, and outstanding results in every paper.</p>
+    </div>
+
+    <div class="prayer">
+      <p>"We ask Allah to crown the efforts of our SS3 and Year 9 students with success, ease every difficulty before them, and make their examinations a source of honour for themselves, their families, and Taqwa High School."</p>
+    </div>
+
+    <div class="sub-hd">Year 9 — Post-Examination Break &amp; BECE Preparation</div>
+    <p class="bt">Following the conclusion of their BECE sittings, Year 9 students were granted a well-deserved <strong>one-week post-examination break</strong>. They resumed on <strong>Sunday, 11th May 2026</strong> and are back in the classroom.</p>
+    <div class="callout amber">
+      <div class="callout-tag">Year 9 · BECE Status</div>
+      <p>The Lagos State BECE timetable has <strong>not yet been released</strong> at the time of this report. In the interim, the school is maintaining <strong>strategic teaching and learning</strong> for Year 9 — reinforcing core topics and keeping students academically sharp and fully prepared across all subjects pending the official schedule.</p>
+    </div>
+  </div>
+
+  <!-- 4. Key Dates -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">04</div><div class="sec-title">Key Dates — Term 2 Close to Term 3 Open</div></div>
+    <p class="bt">For the Exco's reference, the following timeline summarises the key events from the close of the second term through the current third term period:</p>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-date">Wed, 15 Apr 2025</div>
+        <div class="tl-body"><div class="tl-class">Year 9</div><div class="tl-desc">Extension period commenced. Students resumed hostel residency.</div></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Mon, 20 Apr 2025</div>
+        <div class="tl-body"><div class="tl-class">SS3 &amp; Year 9</div><div class="tl-desc">SS3 extension commenced. Year 9 BECE external examinations began.</div></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Mon, 4 May 2026</div>
+        <div class="tl-body"><div class="tl-class">All Classes</div><div class="tl-desc">Third Term resumes — full school in session.</div></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Sun, 11 May 2026</div>
+        <div class="tl-body"><div class="tl-class">Year 9</div><div class="tl-desc">Year 9 resumed following one-week post-BECE break.</div></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">Tue, 12 May 2026</div>
+        <div class="tl-body"><div class="tl-class">SS3</div><div class="tl-desc">WASSCE 2026 commenced — opening paper: Yoruba Language.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Academic Performance -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">05</div><div class="sec-title">Academic Performance — Term 2</div></div>
+    <p class="bt">The second term was defined by consistent academic rigour and an encouraging upward trend in student performance. Teaching and learning remained tightly aligned with our curriculum, and the results from end-of-term examinations reflect the dedication of both students and staff.</p>
+
+    <div class="perf-block">
+      <div class="perf-num">94.6<span>%</span></div>
+      <div>
+        <div class="perf-lbl">Holistic Performance Index · Term 2</div>
+        <div class="perf-desc">A remarkable collective achievement — reflecting dedication across every class, every subject, and every department.</div>
+      </div>
+    </div>
+
+    <div class="sub-hd">Departmental Breakdown</div>
+    <table class="rt">
+      <thead><tr><th class="left">Department</th><th>Performance</th></tr></thead>
+      <tbody>
+        <tr><td class="left">Sciences</td><td>96%</td></tr>
+        <tr><td class="left">Mathematics</td><td>94%</td></tr>
+        <tr><td class="left">Humanities</td><td>95%</td></tr>
+        <tr><td class="left">Languages</td><td>93%</td></tr>
+        <tr><td class="left">Islamic Studies</td><td>97%</td></tr>
+      </tbody>
+    </table>
+    <p class="bt">Individual student results were sent directly to parents via their registered email addresses and are also accessible via <strong>taqwaschoolsportal.org</strong>. Parents who have not yet accessed their ward's result are encouraged to contact the school office.</p>
+  </div>
+
+  <!-- 6. Term 2 Highlights -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">06</div><div class="sec-title">Term 2 Highlights</div></div>
+    <p class="bt">Alhamdulillah — the second term was rich with activities that brought out the best in our students academically, socially, and in character. We summarise the highlights below.</p>
+
+    <div class="sub-hd">Decoration of School Prefects</div>
+    <p class="bt">Four outstanding students were officially decorated as School Prefects for the 2025/2026 academic year — selected for their integrity, academic standing, and leadership. They have stepped into their roles with dignity and we are proud of them.</p>
+
+    <div class="sub-hd">Science Week</div>
+    <p class="bt">Science Week provided a vibrant platform for students to showcase their scientific curiosity. Exhibits and presentations were mounted across the sciences, drawing commendable engagement from the entire school community.</p>
+
+    <div class="sub-hd">Taqwapedia — Mathematics Competition</div>
+    <p class="bt">The Taqwapedia Mathematics Competition brought students across year groups together in a challenging and intellectually stimulating contest, reinforcing mathematical excellence and healthy academic rivalry.</p>
+
+    <div class="sub-hd">Spelling Bee — Semi-Finals</div>
+    <p class="bt">The Spelling Bee semi-final rounds were conducted with remarkable composure from all participants. The competition is advancing to its final stage — watch this space!</p>
+  </div>
+
+  <!-- 7. Staffing -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">07</div><div class="sec-title">Staffing Update</div></div>
+    <div class="callout orange">
+      <div class="callout-tag">⚠ Notice to Exco</div>
+      <p>We wish to draw the Exco's attention to a staffing development that the association should be aware of as we work to address it.</p>
+    </div>
+    <p class="bt">Two members of our teaching staff have tendered their resignations, and a third has tentatively indicated an intention to resign. The affected teaching posts are as follows:</p>
+    <table class="rt">
+      <thead><tr><th class="left">Subject / Department</th><th>Vacancy Status</th></tr></thead>
+      <tbody>
+        <tr><td class="left">Agricultural Science</td><td>Confirmed Vacant</td></tr>
+        <tr><td class="left">Yoruba Language</td><td>Confirmed Vacant</td></tr>
+        <tr><td class="left">Islamic Religious Studies (IRS)</td><td>Tentatively Vacant</td></tr>
+      </tbody>
+    </table>
+    <p class="bt">The administration has already commenced recruitment for the confirmed vacancies and is committed to minimising disruption to instruction. We appreciate the Exco's understanding and welcome any support the association may be able to offer in this process.</p>
+  </div>
+
+  <!-- 8. Student Welfare -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">08</div><div class="sec-title">Student Welfare &amp; Character Formation</div></div>
+    <p class="bt">The school continues to place the holistic well-being of every student at the centre of its work — academic, moral, physical, and spiritual — in line with our mission to nurture God-conscious, well-rounded, and purposeful learners.</p>
+    <ul class="report-ul">
+      <li>Regular supervision of boarding students during prep sessions and after-hours, with pastoral care available throughout the week.</li>
+      <li>Islamic Studies and moral formation sessions integrated into the weekly timetable across all year groups.</li>
+      <li>Welfare concerns from students and parents are addressed promptly through established channels.</li>
+      <li>A safe, orderly, and values-driven school environment has been maintained throughout.</li>
+      <li>Terminal class students (Year 9 and SS3) received dedicated pastoral support during their extension periods.</li>
+    </ul>
+  </div>
+
+  <!-- 10. Madrasah Weekend Programme -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">10</div><div class="sec-title">Upcoming Initiative — Weekend Madrasah Programme</div></div>
+    <p class="bt">The school is pleased to share with the PTA Executive Committee an exciting and significant initiative that is currently in the planning and preparation stage: the launch of a <strong>Weekend Madrasah Programme</strong> for students of Taqwa High School.</p>
+
+    <div class="callout green">
+      <div class="callout-tag">Programme Overview</div>
+      <p>The Weekend Madrasah will provide students with structured Islamic education on weekends, deepening their knowledge of the Quran, Sunnah, Arabic language, and Islamic studies in a focused and immersive environment — complementing what is already delivered during the regular school week.</p>
+    </div>
+
+    <div class="sub-hd">Progress to Date</div>
+    <ul class="report-ul">
+      <li><strong>Candidate Interviews:</strong> Two prospective instructors have been interviewed for the programme. The selection process is ongoing, with a focus on academic qualifications, pedagogical experience, and alignment with the school's values.</li>
+      <li><strong>Hostel Routine Restructuring:</strong> The boarding hostel routine is being reviewed and restructured to accommodate the weekend programme without compromising student rest, welfare, or existing commitments.</li>
+      <li><strong>Expected Launch:</strong> The programme is expected to commence formally after the Eid break, in sha Allah — pending the finalisation of staffing and the completion of logistical arrangements.</li>
+    </ul>
+
+    <div class="callout navy">
+      <div class="callout-tag">A Note to the Exco</div>
+      <p>The administration views this programme as a natural extension of Taqwa's mission to produce God-conscious learners. We welcome the Exco's prayers, goodwill, and any guidance as we bring this initiative to life. Updates will be shared as the programme develops.</p>
+    </div>
+  </div>
+
+  <!-- 11. Closing -->
+  <div class="section">
+    <div class="sec-hd"><div class="sec-num">11</div><div class="sec-title">Closing Remarks</div></div>
+    <p class="bt">As we navigate this pivotal season — with our SS3 students in the examination hall and Year 9 students in active preparation — we ask for the continued prayers, partnership, and goodwill of every member of this PTA Executive Committee.</p>
+    <p class="bt">The second term was, by every measure, a term of growth, grit, and genuine achievement. We step into the third term with the same energy and commitment, determined to see every student finish the year having given their very best — in sha Allah.</p>
+
+    <div class="callout navy">
+      <p>The Exco's attention is drawn to four areas for continued engagement: <strong>support for staffing recruitment</strong> where possible; <strong>awareness of the ongoing WASSCE and BECE examination period</strong>; <strong>continued partnership</strong> as the third term progresses; and <strong>prayers and support for the upcoming Weekend Madrasah Programme</strong> as we prepare for its launch after the Eid break.</p>
+    </div>
+
+    <div class="signoff">
+      <p class="signoff-intro">Submitted with gratitude and in the spirit of shared responsibility for the success of our students and our school. May Allah bless our collective efforts and crown them with excellence.</p>
+      <div class="signoff-name">Head of School</div>
+      <div class="signoff-role">Taqwa High School, Lagos</div>
+      <div class="signoff-date">MAY 2026</div>
+    </div>
+  </div>
+
+</div><!-- /body-wrap -->
+</div><!-- /page -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+(function() {
+  const labels = ['Year 7', 'Year 8', 'Year 9', 'SS1', 'SS2', 'SS3'];
+
+  // Term 2 data
+  const t2boys  = [null, null, null, null, null, null]; // not broken down in T2
+  const t2total = [26, 24, 22, 22, 32, 16];
+
+  // Term 3 data
+  const t3boys  = [16, 12, 10, 8, 21, 9];
+  const t3girls = [11, 13, 12, 15, 12, 7];
+
+  const navy  = '#152742';
+  const navy2 = '#2E75B6';
+  const gold  = '#C6973F';
+  const gold2 = '#e0b96a';
+  const pink  = '#c24e6b';
+  const pink2 = '#e8a0b4';
+
+  new Chart(document.getElementById('genderChart'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        {
+          label: 'Boys — Term 3',
+          data: t3boys,
+          backgroundColor: navy,
+          borderRadius: 3,
+          barPercentage: 0.55,
+          categoryPercentage: 0.85,
+        },
+        {
+          label: 'Girls — Term 3',
+          data: t3girls,
+          backgroundColor: gold,
+          borderRadius: 3,
+          barPercentage: 0.55,
+          categoryPercentage: 0.85,
+        },
+        {
+          label: 'Total — Term 2',
+          data: t2total,
+          backgroundColor: 'rgba(46,117,182,0.18)',
+          borderColor: navy2,
+          borderWidth: 2,
+          borderRadius: 3,
+          type: 'bar',
+          barPercentage: 0.85,
+          categoryPercentage: 0.85,
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: true,
+      plugins: {
+        legend: {
+          position: 'top',
+          labels: {
+            font: { family: 'DM Sans, sans-serif', size: 12 },
+            color: '#2a2a2a',
+            padding: 18,
+            usePointStyle: true,
+            pointStyle: 'rectRounded'
+          }
+        },
+        tooltip: {
+          callbacks: {
+            footer: (items) => {
+              const idx = items[0].dataIndex;
+              const b = t3boys[idx], g = t3girls[idx];
+              return `Term 3 Total: ${b + g}  |  Term 2 Total: ${t2total[idx]}`;
+            }
+          }
+        }
+      },
+      scales: {
+        x: {
+          grid: { display: false },
+          ticks: { font: { family: 'DM Sans, sans-serif', size: 12 }, color: '#2a2a2a' }
+        },
+        y: {
+          beginAtZero: true,
+          max: 40,
+          grid: { color: '#f0ebe3' },
+          ticks: {
+            stepSize: 5,
+            font: { family: 'DM Sans, sans-serif', size: 11 },
+            color: '#888'
+          }
+        }
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
